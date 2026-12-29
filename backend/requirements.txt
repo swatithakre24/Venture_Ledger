@@ -1,0 +1,29 @@
+# --- Web framework ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# --- Settings / validation ---
+pydantic==2.10.4
+pydantic-settings==2.7.1
+email-validator==2.2.0
+
+# --- Database ---
+aiosqlite==0.20.0
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+psycopg2-binary==2.9.10
+alembic==1.14.0
+
+# --- LLM (Anthropic Claude via LangChain) ---
+langchain-core==0.3.76
+langchain-anthropic==0.3.20
+langchain-google-genai==2.1.12
+langgraph==0.2.76
+
+# --- Live web intelligence sources ---
+httpx==0.28.1
+pytrends==4.9.2
+
+# --- Utilities ---
+python-dotenv==1.0.1
